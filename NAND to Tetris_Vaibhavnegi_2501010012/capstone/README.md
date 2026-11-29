@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| Name | [Your full name] |
+| Name | Vaibhav Negi |
 | Roll No. | 2501010012 |
 | K | 12 |
 | Box | starts at row 12, 20 rows tall, 16 px (1 word) wide |
